@@ -27,7 +27,7 @@ body {
 }
 
 .main-content {
-  background-color: blueviolet;
+  background-color: #f8fafc;
   height: 100%;
   width: 85%;
 }
@@ -136,71 +136,85 @@ body {
 }
 
 .grid-container {
-  border: 5px solid rgb(166, 207, 19);
   height: 100%;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-template-rows: repeat(12, 1fr);
-  gap: 0.5rem;
+  gap: 0rem;
 }
 .grid-item {
-  border: 1px solid red;
+  padding: 1rem;
+  margin: 0.5rem;
+  background-color: #ffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 5px 0 #d6d9e2;
+  /* box-shadow: offset-x offset-y blur-radius spread-radius color; */
 
-  display: flex;
+  /* display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: center; */
 }
 
 .grid-item1 {
-  background-color: #d9a441;
   grid-column: span 6;
   grid-row: span 1;
 }
 .grid-item2 {
-  background-color: antiquewhite;
   grid-column: span 6;
   grid-row: span 1;
 }
 .grid-item3 {
-  background-color: rgb(153, 223, 169);
   grid-column: span 3;
   grid-row: span 2;
 }
 .grid-item4 {
-  background-color: rgb(6, 220, 6);
   grid-column: span 3;
   grid-row: span 2;
 }
 
 .grid-item5 {
-  background-color: rgb(218, 112, 130);
   grid-column: span 3;
   grid-row: span 2;
 }
 .grid-item6 {
-  background-color: #d9a441;
   grid-column: span 3;
   grid-row: span 2;
 }
 .grid-item7 {
-  background-color: antiquewhite;
   grid-column: span 7;
   grid-row: span 4;
 }
 .grid-item8 {
-  background-color: rgb(153, 223, 169);
   grid-column: span 5;
   grid-row: span 4;
 }
 .grid-item9 {
-  background-color: rgb(5, 169, 229);
   grid-column: span 7;
   grid-row: span 5;
 }
 .grid-item10 {
-  background-color: rgb(218, 112, 130);
   grid-column: span 5;
   grid-row: span 5;
+}
+#dashbord-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.new-booking {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+  gap: 1rem;
+}
+.btn {
+  padding: 0.8rem;
+  background-color: #13294b;
+  border-radius: 0.5rem;
+  color: #d1caca;
+  font-size: 1rem;
 }
 
 /* @media (max-width: 600px) {
